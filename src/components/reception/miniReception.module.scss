@@ -1,0 +1,33 @@
+@mixin mobile {
+    @media (max-width: 1250px) {
+        .reception {
+            box-sizing: border-box;
+            width: 100%;
+            min-width: 0;
+            height: auto;
+            min-height: 100dvh;
+            margin-inline: auto;
+            padding: 0.75rem;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            height: auto;
+            min-height: 0;
+            align-items: start;
+        }
+
+        .content > * {
+            min-width: 0;
+        }
+
+        .content:not(:has(table)) > :last-child {
+            display: none;
+        }
+
+        .content:has(table) > :first-child {
+            display: none;
+        }
+    }
+}

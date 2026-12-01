@@ -1,0 +1,51 @@
+@mixin mobile {
+    @media (max-width: 1250px) {
+        .clients {
+            box-sizing: border-box;
+            width: 100%;
+            min-width: 0;
+            height: auto;
+            padding: 0;
+            border-right: 0;
+        }
+
+        .clientsSearch {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 0.5rem;
+        }
+
+        .clientsSearch .clientsSearchField {
+            box-sizing: border-box;
+            width: 100%;
+            min-width: 0;
+            min-height: 44px;
+            padding-inline: 0.75rem;
+            font-size: 1rem;
+        }
+
+        .clients > ul {
+            margin: 0.5rem 0 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .listItem {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) auto;
+            align-items: center;
+            gap: 0.5rem;
+            padding-block: 0.625rem;
+        }
+
+        .listItemInfo {
+            min-width: 0;
+            overflow-wrap: anywhere;
+        }
+
+        .listItemButton {
+            min-height: 44px;
+            padding-inline: 0.625rem;
+        }
+    }
+}

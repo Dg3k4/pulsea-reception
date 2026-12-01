@@ -1,0 +1,28 @@
+:root {
+    --background-color-main: #1B1A18FF;
+    --background-color-prime: #E5AE24;
+    --font-color-main: #E5DDCC;
+    --font-color-seconary: #A7A093;
+    --border-color: #3B3832;
+    --border-prime: solid 1px var(--background-color-prime);
+    --border-main: solid 1px var(--border-color);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scrollbar-gutter: stable;
+}
+
+body {
+    background-color: var(--background-color-main);
+    color: var(--font-color-main);
+}
+
+button, input, select, textarea {
+    font: inherit;
+}

@@ -1,0 +1,25 @@
+@use "./miniReception.module" as mini;
+
+.reception {
+    width: calc(100% - 3rem);
+    max-width: 100rem;
+    min-height: 100dvh;
+    margin-inline: auto;
+    padding: 1.5rem;
+    display: grid;
+    grid-template-rows: auto 1fr;
+}
+
+.headLabel {
+    width: auto;
+    border-bottom: solid 1px var(--background-color-prime);
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 1.5fr 3fr;
+    gap: 1rem;
+    height: 100%;
+}
+
+@include mini.mobile;
