@@ -1,21 +1,19 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Pulsea — экран ресепшена
 
-## Getting Started
+Тестовое задание на React, Next.js и TypeScript.
 
-First, run the development server:
+Поиск клиентов по имени и телефону, просмотр абонемента и истории,
+отметка посещений, продажа нового абонемента. Есть мобильная версия.
+
+Данные хранятся в состоянии приложения и сбрасываются после перезагрузки.
+
+## Запуск
+
+Требуется Node.js 20.9 или новее.
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Открыть http://localhost:3000.
